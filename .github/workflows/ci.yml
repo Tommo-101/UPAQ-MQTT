@@ -18,10 +18,19 @@ jobs:
         run: pip install ruff
 
       - name: Lint (ruff)
-        run: ruff check bridge.py
+        run: ruff check --select E4,E7,E9,F bridge.py
 
       - name: Syntax check
         run: python -m py_compile bridge.py
 
       - name: Docker build
         run: docker build -t upaq-mqtt .
+
+      - name: Add-on bridge.py in sync with root
+        run: diff -u bridge.py upaq_mqtt/bridge.py
+
+      - name: Add-on Docker build
+        run: >-
+          docker build
+          --build-arg BUILD_FROM=ghcr.io/home-assistant/amd64-base:3.21
+          -t upaq-mqtt-addon upaq_mqtt
