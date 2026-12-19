@@ -76,14 +76,13 @@ All config is via environment variables (`.env`):
 ## Run as a Home Assistant add-on
 
 On Home Assistant OS / Supervised you can run the bridge as a native add-on
-instead of Docker Compose. This is the **1.2.0-beta.1** add-on branch; the stable
-repository remains on `main`.
+instead of Docker Compose. Install the stable add-on from this repository.
 
-[![Add repository to my Home Assistant](https://my.home-assistant.io/badges/supervisor_add_addon_repository.svg)](https://my.home-assistant.io/redirect/supervisor_add_addon_repository/?repository_url=https%3A%2F%2Fgithub.com%2FTommo-101%2FUPAQ-MQTT%23beta)
+[![Add repository to my Home Assistant](https://my.home-assistant.io/badges/supervisor_add_addon_repository.svg)](https://my.home-assistant.io/redirect/supervisor_add_addon_repository/?repository_url=https%3A%2F%2Fgithub.com%2FTommo-101%2FUPAQ-MQTT)
 
 1. **Settings → Add-ons → Add-on store → ⋮ → Repositories**, add
-   `https://github.com/Tommo-101/UPAQ-MQTT#beta` (or click the badge above).
-2. Install **UniFi Protect Air Quality (MQTT) Beta** and fill in the Protect
+   `https://github.com/Tommo-101/UPAQ-MQTT` (or click the badge above).
+2. Install **UniFi Protect Air Quality (MQTT)** and fill in the Protect
    details on the Configuration tab — the add-on exposes the same settings as
    the environment variables above.
 3. Start the add-on and check its log. Full details in
@@ -133,3 +132,7 @@ matching sensor.
 Built by [Tommo-101](https://github.com/Tommo-101), with the API
 reverse-engineering and implementation done together with
 [Claude Code](https://claude.com/claude-code) (Anthropic).
+
+Contributions in this release:
+- [Lammerink](https://github.com/Lammerink) — [Home Assistant add-on packaging (#5)](https://github.com/Tommo-101/UPAQ-MQTT/pull/5).
+- [szeremeta1](https://github.com/szeremeta1) — [optional publish interval (#7)](https://github.com/Tommo-101/UPAQ-MQTT/pull/7).
