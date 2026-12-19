@@ -18,7 +18,7 @@ jobs:
         run: pip install ruff
 
       - name: Lint (ruff)
-        run: ruff check bridge.py
+        run: ruff check --select E4,E7,E9,F bridge.py
 
       - name: Syntax check
         run: python -m py_compile bridge.py
