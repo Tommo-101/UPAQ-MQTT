@@ -30,10 +30,13 @@ switch over.
 | `protect_user` | yes | — | Local Protect username |
 | `protect_pass` | yes | — | Local Protect password |
 | `discovery_prefix` | no | `homeassistant` | HA MQTT discovery prefix |
+| `publish_interval` | no | `0` | Seconds between routine reading updates; status changes and new vape detections are immediate |
 | `mqtt_host` | no | *(auto)* | Leave empty to auto-detect the Mosquitto add-on |
 | `mqtt_port` | no | `1883` | Only used when `mqtt_host` is set |
 | `mqtt_user` | no | — | Only used when `mqtt_host` is set |
 | `mqtt_pass` | no | — | Only used when `mqtt_host` is set |
+
+Set `publish_interval` (for example, `30`) to coalesce routine readings and reduce recorder writes. The first reading after startup/reconnect, status-level changes, and new vape detections publish immediately.
 
 If you run the official **Mosquitto broker add-on**, leave all `mqtt_*` fields
 empty — the add-on picks up the broker host, port, and credentials from Home

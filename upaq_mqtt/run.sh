@@ -9,6 +9,7 @@ export PROTECT_HOST="$(bashio::config 'protect_host')"
 export PROTECT_USER="$(bashio::config 'protect_user')"
 export PROTECT_PASS="$(bashio::config 'protect_pass')"
 export DISCOVERY_PREFIX="$(bashio::config 'discovery_prefix' 'homeassistant')"
+export PUBLISH_INTERVAL="$(bashio::config 'publish_interval' '0')"
 
 if bashio::config.has_value 'mqtt_host'; then
     # Explicit broker settings win.

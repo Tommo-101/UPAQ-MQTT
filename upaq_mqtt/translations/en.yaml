@@ -17,6 +17,11 @@ configuration:
     description: >-
       Home Assistant MQTT discovery prefix. Leave at "homeassistant" unless
       you changed it in the MQTT integration.
+  publish_interval:
+    name: Sensor update interval
+    description: >-
+      Seconds between routine reading updates. Use 0 to publish every change;
+      status changes and new vape detections are always immediate.
   mqtt_host:
     name: MQTT broker host (optional)
     description: >-

@@ -1,5 +1,5 @@
-name: UniFi Protect Air Quality (MQTT)
-version: "1.1.0"
+name: UniFi Protect Air Quality (MQTT) Beta
+version: "1.2.0-beta.1"
 slug: upaq_mqtt
 description: >-
   Bridges UniFi Protect UP-AirQuality sensors to MQTT with Home Assistant
@@ -19,11 +19,13 @@ options:
   protect_user: ""
   protect_pass: ""
   discovery_prefix: homeassistant
+  publish_interval: 0
 schema:
   protect_host: str
   protect_user: str
   protect_pass: password
   discovery_prefix: str
+  publish_interval: "float(0,)"
   mqtt_host: str?
   mqtt_port: port?
   mqtt_user: str?
