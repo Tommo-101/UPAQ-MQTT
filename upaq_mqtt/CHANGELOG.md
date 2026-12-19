@@ -1,9 +1,10 @@
 # Changelog
 
-## 1.2.0-beta.1
+## 1.2.0
 
-- Beta combining multi-sensor support, optional `PUBLISH_INTERVAL`, and Home Assistant add-on packaging.
+- Combines multi-sensor support, optional `PUBLISH_INTERVAL`, and Home Assistant add-on packaging.
 - Add-on configuration exposes `publish_interval`; `0` preserves publish-on-every-change behavior.
+- Thanks to [Lammerink](https://github.com/Lammerink) for the add-on packaging (#5) and [szeremeta1](https://github.com/szeremeta1) for the publish interval (#7).
 
 ## 1.1.0
 
